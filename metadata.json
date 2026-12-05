@@ -1,0 +1,6 @@
+{
+  "name": "Monet Island",
+  "description": "Interactive Android Dynamic Island prototype and Jetpack Compose Material 3 Expressive project studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
